@@ -1,0 +1,175 @@
+:root {
+  --bg-color: #8cc461;
+  --secondary-color: #004429;
+  --font-family: Arial, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: var(--bg-color);
+  font-family: var(--font-family);
+}
+
+.hurrayLayout {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#celebration {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+#celebration .stars {
+  position: absolute;
+  top: -4rem;
+  width: 37%;
+  margin-top: 7rem;
+}
+
+#celebration .trophy {
+  margin-top: 9rem;
+  height: 45%;
+}
+
+.headingsContainer {
+  color: #fff;
+  text-align: center;
+}
+.celebration__title {
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  font-size: 4rem;
+}
+.celebration__sub-title {
+  font-weight: bold;
+  letter-spacing: 0.32em;
+  font-size: 1.5rem;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.playBtn {
+  display: inline-block;
+  margin-top: 1rem;
+  text-decoration: none;
+  background: #fff;
+  color: #6b6b6b;
+  border-radius: 12px;
+  padding: 0.75rem 2rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.08);
+}
+.playBtn:active {
+  transform: translateY(1px);
+}
+
+.rulesBtn {
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  right: 0;
+}
+
+.rulesBtn .btnRow {
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+  display: inline-flex;
+  gap: 1rem;
+}
+.rulesBtn .btnRow button,
+.rulesBtn > button {
+  border: 1.5px solid #fff;
+  color: #fff;
+  background-color: transparent;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.ruleDetails {
+  width: 19rem;
+  background-color: var(--secondary-color);
+  position: fixed;
+  bottom: 5rem;
+  right: 3rem;
+  padding: 1rem 2.2rem;
+  border: 5px solid white;
+  border-radius: 0.5rem;
+  z-index: 20;
+  display: none;
+}
+
+.ruleDetails h3 {
+  background-color: var(--secondary-color);
+  color: white;
+  text-align: center;
+  padding-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.ruleDetails ul {
+  list-style: square;
+  color: white;
+  background-color: var(--secondary-color);
+  gap: 1rem;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+.ruleDetails li {
+  background-color: var(--secondary-color);
+}
+.ruleDetails ul li::marker {
+  color: #ffa943;
+}
+
+.ruleDetails .close {
+  border: 5px solid white;
+  width: 3rem;
+  height: 3rem;
+  color: white;
+  background-color: red;
+  padding: 1rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: -2.3rem;
+  right: -1.4rem;
+  cursor: pointer;
+}
+.ruleDetails .close img {
+  background-color: red;
+  height: 1.5rem;
+}
+
+@media (min-width: 1440px) {
+  .ruleDetails {
+  z-index: 1000;
+  }
+}
+
+@media (max-width: 540px) {
+
+  .ruleDetails {
+  z-index: 1000;
+  }
+}

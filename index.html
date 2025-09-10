@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.module.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+</head>
+<body>
+    <main>
+        <header class="headerContainer">
+            <div class="titleContainer">
+                <p>ROCK</p>
+                <p>PAPER</p>
+                <p>SCISSORS</p> 
+            </div>
+
+            <div class="scoreContainer">
+
+                <div class="scoreBox">
+                    <div>
+                        <p>COMPUTER</p>
+                        <p>SCORE</p>
+                    </div>
+                    <p id="computerScore">0</p>
+                </div>
+
+
+                <div class="scoreBox">
+                    <div>
+                        <p>YOUR</p>
+                        <p>SCORE</p>
+                    </div>
+                    <p id="playerScore">0</p>
+                </div>
+
+            </div>
+        </header>
+
+        <section class="gameContainer">
+            
+            <div class="triangle">
+                <img class="line1" src="./assets/Line 1.png" alt="line">
+                <div>
+                <img class="line3" src="./assets/Line 3.png" alt="line">
+                <img class="line2" src="./assets/Line 2.png" alt="line">
+                </div>
+            </div>
+
+            <div class="choicesContainer">
+                <div class="imgRow">
+                
+                <div class="imgBg">
+                <img src="./assets/rock.png" alt="rock"/>
+                </div>
+
+                <div class="imgBg">
+                <img src="./assets/scissors.png" alt="scissors"/>
+                </div>
+                </div>
+             
+                <div class="anotherimgBg">
+                <img src="./assets/paper.png" alt="paper"/>
+                </div>
+            </div>
+            </section>
+
+            <section class="rulesBtn">
+                <button type="button">RULES</button>
+            </section>
+
+            <section class="ruleDetails">
+
+                <div>
+                    <h3>Game Rules</h3>
+                    <ul>
+                        <li>Rock beats scissors, scissors beat paper, 
+                            and paper beats rock.</li>
+
+                        <li>Agree ahead of time whether 
+                            you’ll count off “rock, paper, 
+                            scissors, shoot” or just “rock, 
+                            paper, scissors.”</li>
+
+                        <li>Use rock, paper, scissors to settle 
+                            minor decisions or simply play to 
+                            pass the time</li>
+
+                        <li>If both players lay down the same 
+                            hand, each player lays down another hand</li>
+                    </ul>
+                    </div>
+
+                    <div class="close">
+                      <img src="./assets/close.png" alt="close">
+                    </div>
+            </section>
+    </main>
+
+    <script src="./logic.js"></script>
+</body>
+</html>
